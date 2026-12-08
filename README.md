@@ -1,7 +1,10 @@
+[![make.fun · u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/TUHIN729/best-ai-shorts-formula-01/rank.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/TUHIN729/best-ai-shorts-formula-01/reward.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+
 # Best AI Shorts Formula — Lock Hook, Caption & Retention
 
-make.fun bounty `u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703`
-($2 pot, FREE). Deadline Wed 9 Dec 07:50 Dhaka.
+Entry for the [make.fun bounty "Best AI Shorts Formula — Lock Hook, Caption & Retention"](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703) ($2 pot, FREE). Deadline Wed 9 Dec 07:50 Dhaka.
 
 ## What this is
 
